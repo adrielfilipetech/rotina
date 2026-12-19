@@ -1,5 +1,7 @@
 # Rotina
 
+![Tela do Rotina em modo escuro com a agenda fictícia de uma oficina de design e a atividade “Criar protótipo” em andamento](docs/rotina.png)
+
 Agenda semanal com atividade atual, lembretes de água, timer e alarme. Funciona no navegador e salva os horários no seu computador.
 
 ## Como abrir
